@@ -6,7 +6,7 @@ from analysis.cymatics_solver import get_chladni_vibration
 from analysis.fft_engine import AudioAnalyzer
 
 # Configuration
-FILE_PATH = 'data/input/heat-waves.mp3'
+FILE_PATH = 'data/input/nonstop.mp3'
 WIDTH, HEIGHT = 1920, 1080
 FPS = 60
 BINS = 80 

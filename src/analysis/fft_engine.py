@@ -48,6 +48,6 @@ class AudioAnalyzer:
 # Quick test logic
 if __name__ == "__main__":
     # Test with a file in data/input/ (ensure you put one there!)
-    analyzer = AudioAnalyzer('data/input/heat-waves.mp3')
+    analyzer = AudioAnalyzer('data/input/daylight.mp3')
     print(f"Total Frames: {analyzer.get_total_frames()}")
     pass
