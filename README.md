@@ -1,0 +1,2 @@
+# AuraSync
+Audio visualization project.
